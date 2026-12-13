@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>8 道反直觉的相对论题，你能拿几分？</title>
+<style>
+:root { --bg:#0f1218; --panel:#1a1e27; --line:#2c3240; --ink:#f4f2ec; --muted:#a9a79f; --sun:#f5c451; --key:#7ab8ff; color-scheme:dark; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.75 -apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif; }
+main { max-width:760px; margin:0 auto; padding:36px 20px 60px; }
+h1 { font-size:32px; line-height:1.35; margin:0 0 8px; }
+h2 { font-size:26px; margin:56px 0 8px; color:var(--sun); }
+h3 { font-size:22px; margin:2px 0 14px; }
+h4 { font-size:16px; margin:22px 0 4px; color:var(--muted); }
+p { margin:10px 0; }
+a { color:var(--key); overflow-wrap:anywhere; }
+small,.by,.cond { color:var(--muted); font-size:15px; }
+nav { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0; }
+nav a { border:1px solid var(--line); border-radius:10px; padding:8px 16px; text-decoration:none; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; margin:20px 0; }
+.tag { margin:0; color:var(--muted); font-size:15px; }
+.tag span { margin-left:6px; background:var(--sun); color:var(--bg); border-radius:99px; padding:1px 10px; font-size:13px; }
+img { display:block; width:100%; height:auto; background:var(--bg); border-radius:10px; }
+.stem { font-size:18px; margin-top:16px; }
+.opts,.score,.src { list-style:none; margin:14px 0; padding:0; }
+.opts li { display:flex; gap:12px; border:1px solid var(--line); border-radius:10px; padding:9px 14px; margin:8px 0; }
+.opts b,.score b { color:var(--sun); }
+.score li { display:flex; gap:10px; align-items:baseline; margin:8px 0; }
+.score em { flex:none; font-style:normal; font-size:14px; border-radius:99px; padding:0 9px; }
+.s0 { background:#3a2f33; color:#e79a9a; } .s1 { background:#3a352b; color:#ff9a57; }
+.s2 { background:#25344a; color:#7ab8ff; } .s3 { background:#263a2c; color:#8fd694; }
+.ans { color:#8fd694; font-weight:700; }
+summary { cursor:pointer; color:var(--key); font-weight:600; padding:6px 0; }
+.calc { padding:12px 22px; margin:12px 0; }
+.calc summary { color:var(--ink); font-size:18px; }
+[id] { scroll-margin-top:70px; }
+.eq { background:var(--bg); border-radius:10px; padding:10px 14px; margin:12px 0; line-height:2; }
+.eq i, p i { font-family:Georgia,"Times New Roman",serif; }
+.nw { white-space:nowrap; }
+.fr { display:inline-block; vertical-align:middle; text-align:center; line-height:1.4; margin:4px 2px; }
+.fr > span { display:block; padding:0 5px; } .fr > span:first-child { border-bottom:1px solid currentColor; }
+sup { line-height:0; }
+table { width:100%; border-collapse:collapse; margin:12px 0; font-size:16px; }
+th,td { text-align:left; padding:8px 8px 8px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+th { color:var(--muted); font-weight:400; font-size:14px; }
+.rank { max-width:320px; }
+.src li { margin:6px 0; font-size:15px; } .src a { margin-left:6px; }
+.list li { margin:10px 0; }
+footer { margin-top:50px; color:var(--muted); font-size:15px; }
+@media (max-width:480px) { main { padding:26px 14px 44px; } h1 { font-size:27px; } .card { padding:16px; } .calc { padding:8px 16px; } table { font-size:15px; } .eq { padding:8px 10px; font-size:16px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>8 道反直觉的相对论题，你能拿几分？</h1>
+<p class="by">羊驼爸比</p>
+<p>8 道题，考场从珠峰顶一直排到深空。每题四个选项，不用算。其中有一道，爱因斯坦当年也整错了。</p>
+<p>答案都收起来了，点开才看得到。先选，再点。</p>
+<nav><a href="#quiz">题目</a><a href="#calc">怎么算的</a><a href="#outline">视频大纲</a></nav>
+
+<section id="quiz">
+<h2>一、题目</h2>
+<p>四个选项按想得对的程度，给 3 分、2 分、1 分、0 分。自己记一下，最后加起来，满分 24。</p>
+<p class="cond">题目都简化过，数字大多是估算。</p>
+
+<article class="card" id="q1">
+<p class="tag">第 1 题 <span>地面</span></p>
+<h3>珠峰和海边</h3>
+<img src="img/q1.svg" width="640" height="360" alt="一座雪山，峰顶一台钟，海边一台钟，走 100 年">
+<p class="stem">珠峰顶上一台钟，海边一台钟，一模一样，走 100 年。哪台快，差多少？</p>
+<p class="cond">条件：两台钟都静止在地面上，不算山本身的质量。</p>
+<ol class="opts"><li><b>A</b><span>峰顶快，差约 3 秒</span></li><li><b>B</b><span>峰顶快，差约 3 毫秒</span></li><li><b>C</b><span>海边快，差约 3 秒</span></li><li><b>D</b><span>海边快，差约 3 毫秒</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：B</p>
+<ul class="score"><li><b>A</b><em class="s2">2 分</em><span>方向对了，数大了约一千倍。</span></li><li><b>B</b><em class="s3">3 分</em><span>方向和大小都对。</span></li><li><b>C</b><em class="s0">0 分</em><span>方向反了，数也大了约一千倍。</span></li><li><b>D</b><em class="s1">1 分</em><span>大小对，方向反了。</span></li></ul>
+<p>离地越高，钟走得越快。峰顶比海边高 8849 米，100 年快约 3 毫秒。</p><p>一天只差 83 纳秒左右，可最好的钟一天就分得出来。</p><p>2010 年，美国 NIST 把一台光钟抬高 33 厘米，就量出了快慢。2022 年，一毫米也行。</p>
+<p><a href="#c1">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q2">
+<p class="tag">第 2 题 <span>深空</span></p>
+<h3>飞过的骰子</h3>
+<img src="img/q2.svg" width="640" height="360" alt="羊驼举着相机，一个接近光速的骰子横着飞过，照片里打着问号">
+<p class="stem">一个骰子以接近光速，从你正前方很远处横着飞过。它飞到正前方那一刻发出的光，被你拍成了照片。照片里它是什么样？</p>
+<p class="cond">条件：相机什么波段都拍得到，骰子一面正对你。</p>
+<ol class="opts"><li><b>A</b><span>像转了个角度，露出后侧面</span></li><li><b>B</b><span>压扁的长方形，位置落后些</span></li><li><b>C</b><span>还是正方形，和停着时一样</span></li><li><b>D</b><span>压扁的长方形，只看到正面</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：A</p>
+<ul class="score"><li><b>A</b><em class="s3">3 分</em><span>正面变窄，后侧面的光也赶上了这张照片。</span></li><li><b>B</b><em class="s2">2 分</em><span>位置落后说对了，漏了后侧面。</span></li><li><b>C</b><em class="s0">0 分</em><span>正面变窄了，后侧面也露出来了。</span></li><li><b>D</b><em class="s1">1 分</em><span>只想到尺子量出来的变短。</span></li></ul>
+<p>拿尺子量，骰子在运动方向上确实变短了。</p><p>可照片拍的是同一刻到相机的光。骰子往前跑，让开了路，后面那一面发的光也进来了。</p><p>结果照片里的骰子像转了个角度。这叫 Terrell–Penrose 效应。1924 年兰帕就算过，没人注意。1959 年泰瑞尔和彭罗斯又各自想到，才出了名。</p><p>飞过的要是一个球，照片里的轮廓永远是圆的。</p><p>2025 年，维也纳的团队用超短激光和高速相机，把等效光速降到每秒 2 米以下，真拍出来了。</p>
+<p><a href="#c2">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q3">
+<p class="tag">第 3 题 <span>地面</span></p>
+<h3>车里的挂件和气球</h3>
+<img src="img/q3.svg" width="640" height="360" alt="一辆车里，后视镜吊着挂件，座位上拴着氦气球，车要开始加速">
+<p class="stem">后视镜吊着一个挂件，座位上拴着一个氦气球。车往前一直加速，等稳定后，在车里看，两根绳子会怎样？</p>
+<p class="cond">条件：车窗全关，气球前后都空。</p>
+<ol class="opts"><li><b>A</b><span>都往后歪，歪得一样多</span></li><li><b>B</b><span>挂件后气球前，歪得一样多</span></li><li><b>C</b><span>都往后歪，气球歪得少</span></li><li><b>D</b><span>挂件后气球前，气球歪得少</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：B</p>
+<ul class="score"><li><b>A</b><em class="s0">0 分</em><span>忘了气球比空气轻。</span></li><li><b>B</b><em class="s3">3 分</em><span>两根绳子是平行的。</span></li><li><b>C</b><em class="s1">1 分</em><span>看出气球不一样，方向还是错了。</span></li><li><b>D</b><em class="s2">2 分</em><span>方向都对，角度其实一样。</span></li></ul>
+<p>挂件往后歪，这个大家都见过。</p><p>气球往前歪。空气比气球重，车一加速，空气被甩到车尾，把气球挤向前。</p><p>拿一瓶水，留个气泡，猛地往前推，气泡往前跑。</p><p>在车里看，加速就像多了一份往后拉的重力。车里的「下」整个歪向后下方，挂件顺着它垂，气球逆着它飘，所以两根绳子平行。</p><p>爱因斯坦后来说，想到加速和重力分不出来，是他一生最快乐的念头。</p>
+<p><a href="#c3">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q4">
+<p class="tag">第 4 题 <span>深空</span></p>
+<h3>很长的棍子</h3>
+<img src="img/q4.svg" width="640" height="360" alt="羊驼在小行星上，转轴上装着一根 4.8 万公里长的碳纤维棍子">
+<p class="stem">远离星球的太空里，一根碳纤维棍子长约 4.8 万公里，一头装在一颗小行星的转轴上，慢慢转起来。一秒一圈的话，另一头就是光速。实际上它最快能到多快？</p>
+
+<ol class="opts"><li><b>A</b><span>能超过光速，只要棍子足够长</span></li><li><b>B</b><span>能贴近光速，只差最后一点点</span></li><li><b>C</b><span>光速的百分之一，再快就甩断</span></li><li><b>D</b><span>每秒只有几公里，再快就甩断</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：D</p>
+<ul class="score"><li><b>A</b><em class="s0">0 分</em><span>有质量的东西到不了光速，棍子也早断了。</span></li><li><b>B</b><em class="s1">1 分</em><span>离光速还差十几万倍，棍子就断了。</span></li><li><b>C</b><em class="s2">2 分</em><span>知道会断，把材料想得太结实了。</span></li><li><b>D</b><em class="s3">3 分</em><span>碳纤维的末端最快每秒两公里多。</span></li></ul>
+<p>转起来，棍子得一直拽住外面那一截。越转越快，拽得越狠，根上先断。</p><p>粗细一样的棍子，末端最快多少，只看材料的强度和密度，和多长没关系。结实的碳纤维，末端也就每秒两公里多。高强度钢约每秒 700 米。</p><p>离光速差十几万倍。卡住它的是材料，光速根本没轮到出场。</p>
+<p><a href="#c4">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q5">
+<p class="tag">第 5 题 <span>轨道</span></p>
+<h3>看到的太阳和拉着你的太阳</h3>
+<img src="img/q5.svg" width="640" height="360" alt="太阳和绕着它转的地球，光和引力都要走 8 分钟多">
+<p class="stem">地球每秒 30 公里绕太阳转。阳光要走 8 分钟多，太阳引力的变化也按光速传。你看到的太阳方向，和引力拉地球的方向，一样吗？</p>
+
+<ol class="opts"><li><b>A</b><span>一样，两个都是八分钟前的</span></li><li><b>B</b><span>不一样，引力传得比光更快</span></li><li><b>C</b><span>一样，太阳就在看到的地方</span></li><li><b>D</b><span>不一样，引力指向现在位置</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：D</p>
+<ul class="score"><li><b>A</b><em class="s2">2 分</em><span>想到了路上要花时间，漏了地球自己在跑。</span></li><li><b>B</b><em class="s1">1 分</em><span>结论对，理由错。引力的变化也按光速传。</span></li><li><b>C</b><em class="s0">0 分</em><span>看到的太阳偏了一点，1729 年就发表了。</span></li><li><b>D</b><em class="s3">3 分</em><span>看到的偏了约 20.5 角秒，引力没偏。</span></li></ul>
+<p>光像雨。雨竖直落，你一跑，雨就像从前面斜着打来。地球一直在跑，看到的太阳就偏了约 20.5 角秒，是太阳宽度的 1% 左右。这叫光行差，布拉德雷 1729 年发表。</p><p>引力不偏。站在太阳那边看，太阳不动，引力场一直摆在它周围。地球跑到哪，都被拉向太阳现在在的地方。</p><p>2017 年两颗中子星相撞，引力波和光走了 1.3 亿年，几乎同时到。所以引力的变化没有比光快。</p>
+<p><a href="#c5">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q6">
+<p class="tag">第 6 题 <span>轨道</span></p>
+<h3>空间站和同步卫星</h3>
+<img src="img/q6.svg" width="640" height="360" alt="地球外面两条轨道，近的是空间站，远的是同步卫星">
+<p class="stem">空间站离地 400 公里，相对地心每秒飞 7.7 公里。同步卫星离地 3.6 万公里，每秒飞 3 公里。和海平面上的钟比，它们的钟走得怎样？</p>
+
+<ol class="opts"><li><b>A</b><span>都更慢，飞着的钟都走得慢</span></li><li><b>B</b><span>都一样快，好钟在哪都一样</span></li><li><b>C</b><span>空间站更慢，同步卫星更快</span></li><li><b>D</b><span>空间站更快，同步卫星更慢</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：C</p>
+<ul class="score"><li><b>A</b><em class="s2">2 分</em><span>只想到速度。空间站那半说对了。</span></li><li><b>B</b><em class="s0">0 分</em><span>钟再好，也会受速度和高度影响。</span></li><li><b>C</b><em class="s3">3 分</em><span>两边谁赢都说对了。</span></li><li><b>D</b><em class="s1">1 分</em><span>两件事都想到了，两边都说反了。</span></li></ul>
+<p>有两件事在较劲。飞得快，钟会慢一点。离地远了，钟又会快一点。</p><p>空间站飞得低、飞得快，速度赢了，每天慢约 25 微秒。</p><p>同步卫星飞得高、飞得慢，高度赢了，每天快约 47 微秒。</p><p>分界线离地约 3200 公里，轨道半径约是地球半径的 1.5 倍。</p><p>导航卫星的钟每天快约 38 微秒。要是不提前调好，一天就差出十多公里。</p>
+<p><a href="#c6">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q7">
+<p class="tag">第 7 题 <span>地面</span></p>
+<h3>赤道和北极</h3>
+<img src="img/q7.svg" width="640" height="360" alt="地球上北极一台钟，赤道一台钟，赤道标着每秒 465 米">
+<p class="stem">两台一模一样的原子钟，都放在平静的海平面上。一台在赤道，跟着地球自转每秒跑约 465 米。一台在北极，几乎不动。哪台走得快？</p>
+
+<ol class="opts"><li><b>A</b><span>赤道慢，它跟着地球在跑</span></li><li><b>B</b><span>一样快，两种影响正好抵消</span></li><li><b>C</b><span>赤道快，它离地心远一些</span></li><li><b>D</b><span>赤道慢，那里引力更大</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：B</p>
+<ul class="score"><li><b>A</b><em class="s2">2 分</em><span>只算了速度。爱因斯坦 1905 年也是这么写的。</span></li><li><b>B</b><em class="s3">3 分</em><span>速度和高度都算上了。</span></li><li><b>C</b><em class="s1">1 分</em><span>只算了高度，漏了速度。</span></li><li><b>D</b><em class="s0">0 分</em><span>理由反了，赤道的重力比两极小。</span></li></ul>
+<p>先算速度。赤道的钟每秒跑 465 米，每天要慢约 100 纳秒。</p><p>再看高度。地球转得太久，被甩扁了一点，赤道比两极离地心远 21 公里。站得高，钟要快。</p><p>两种影响在海平面上正好抵消，一样快。海面本来就是地球转出来的形状，全世界海平面上的钟都一样快。国际原子时的一秒，就是按海平面上的钟定的。</p><p><b>A 是爱因斯坦 1905 年的答案。</b>他在狭义相对论那篇论文里写，赤道上的摆轮钟要比两极一模一样的钟慢一点点。</p><p>那时候还没有广义相对论，他只算了速度这一半。两年后，他自己把引力这一半补上了。按这套题的打分，1905 年的爱因斯坦拿 2 分。</p>
+<p><a href="#c7">这题怎么算的</a></p>
+</details>
+</article>
+
+<article class="card" id="q8">
+<p class="tag">第 8 题 <span>深空</span></p>
+<h3>回头看地球</h3>
+<img src="img/q8.svg" width="640" height="360" alt="羊驼坐在一直加速的飞船里，回头看远处的地球">
+<p class="stem">你坐飞船出发，船上一直感到 1g，飞了 30 年。你一直回头用望远镜看地球。这时看到的，是地球在你出发后多久的样子？</p>
+<p class="cond">条件：不考虑宇宙膨胀，什么波段都看得见。</p>
+<ol class="opts"><li><b>A</b><span>十来年后的样子，光在路上</span></li><li><b>B</b><span>30 年后的样子，和你同步</span></li><li><b>C</b><span>不到 1 年的样子，光追不上</span></li><li><b>D</b><span>很多年后的样子，你的钟慢</span></li></ol>
+<details><summary>选好了，看答案和分数</summary>
+<p class="ans">3 分答案：C</p>
+<ul class="score"><li><b>A</b><em class="s2">2 分</em><span>想到了光要赶路，没想到后面的光追不上。</span></li><li><b>B</b><em class="s0">0 分</em><span>光要走时间，看到的不会同步。</span></li><li><b>C</b><em class="s3">3 分</em><span>约 354 天以后发出的光，永远追不上你。</span></li><li><b>D</b><em class="s1">1 分</em><span>想到了钟慢。可你在往远处跑，看到的地球是慢放的。</span></li></ul>
+<p>你一直在加速。出发约 354 天以后地球发出的光，永远追不上你。</p><p>望远镜里的地球越来越慢，越来越红。</p><p>船上 1 年，你看到地球的第 228 天。5 年，第 352 天。30 年，还差一点点到第 354 天。</p><p>第 354 天以后家里发生的事，你在船上再也看不到了。</p>
+<p><a href="#c8">这题怎么算的</a></p>
+</details>
+</article>
+
+<div class="card" id="rank">
+<h3>算分</h3>
+<p>四个选项乱选，平均也有 12 分。</p>
+<table class="rank"><tr><th>总分</th><th>段位</th></tr><tr><td>0–5</td><td>青铜</td></tr><tr><td>6–9</td><td>白银</td></tr><tr><td>10–13</td><td>黄金</td></tr><tr><td>14–17</td><td>铂金</td></tr><tr><td>18–20</td><td>钻石</td></tr><tr><td>21–23</td><td>星辰</td></tr><tr><td>24</td><td>王者</td></tr></table>
+</div>
+</section>
+
+<section id="calc">
+<h2>二、怎么算的</h2>
+<p>这一部分有答案，做完题再看。点题目名字展开。</p>
+
+<details class="card calc"><summary>第 1 题　珠峰和海边</summary>
+<div id="c1" class="body">
+<p>钟走多快，看两件事：离地心多远，还有自己跑多快。把峰顶和海边各算一遍，再相减。</p><div class="eq"><div>快的比例 = <span class="fr"><span>引力那份 − 自转那份</span><span><i>c</i>²</span></span></div><div>引力那份 = <i>GM</i> × ( <span class="fr"><span>1</span><span><i>R</i></span></span> − <span class="fr"><span>1</span><span><i>R</i> + <i>h</i></span></span> )</div><div>引力那份 ≈ 86712 m²/s²</div><div>自转那份 ≈ 234 m²/s²</div></div><p><i>R</i> 是北纬 28° 那里的海平面到地心的距离，6373.5 公里。<i>h</i> 是峰顶海拔，8849 米。</p><p>峰顶离地轴远一点，跟着地球自转也跑得快一点，所以自转那份要减掉。它只占 0.27%。</p><div class="eq"><div>快的比例 ≈ 9.62 × 10<sup>−13</sup></div><div>× 一天 86400 秒 ≈ <b>83 纳秒</b></div><div>× 100 年 ≈ <b>3.04 毫秒</b></div></div><p>地球有点扁，把这一点也算进去，100 年还是 3.04 毫秒。山本身的引力没算，影响大约 1%。</p><p>33 厘米的高度差，对应的比例是 3.6 × 10<sup>−17</sup>。一毫米是 1.1 × 10<sup>−19</sup>。</p>
+<h4>来源</h4>
+<ul class="src"><li>Chou 等，2010，光钟实验 <a href="https://doi.org/10.1126/science.1192720">Science 329, 1630</a> <a href="https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal">NIST 新闻稿</a></li><li>Bothwell 等，2022，一毫米高度差 <a href="https://doi.org/10.1038/s41586-021-04349-7">Nature 602, 420</a></li><li>地球的引力常数和自转速度 <a href="https://iers-conventions.obspm.fr/content/chapter1/icc1.pdf">IERS 表 1.1</a> <a href="https://iers-conventions.obspm.fr/archive/2003/chapter1/tn32_c1.pdf">IERS 2003 表 1.1</a></li><li>地球半径 <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html">NASA 地球数据表</a></li></ul>
+<p><a href="#q1">回到第 1 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 2 题　飞过的骰子</summary>
+<div id="c2" class="body">
+<p>设骰子边长是 1，速度是光速的 β 倍。</p><div class="eq"><div>照片里正面的宽度² = 1 − β²</div><div>照片里后侧面的宽度 = β</div></div><p>正面那一条就是运动方向上的变短。</p><p>后侧面那一条来自时间差。后侧面上，离你远的那条棱要早一点发光，才能同时到相机。那时骰子还在后面一点，所以这一面在照片上铺开了。</p><p>一个停着的方块转过 θ 角，正面宽 cos θ，侧面宽 sin θ。两边一对，就知道它看着像转了多少。</p><div class="eq"><div>sin θ = β</div></div><table><tr><th>速度</th><th>像转了</th><th>正面宽</th><th>后侧面宽</th></tr><tr><td>光速的 50%</td><td>30.0°</td><td>0.866</td><td>0.500</td></tr><tr><td>光速的 90%</td><td>64.2°</td><td>0.436</td><td>0.900</td></tr><tr><td>光速的 99%</td><td>81.9°</td><td>0.141</td><td>0.990</td></tr></table><p>光的颜色也会变。速度到光速的 90% 时，波长拉长到 2.29 倍。所以题目写了「什么波段都拍得到」。</p><p>这里把骰子放得很远。离得近的话，照片里的边会弯。</p>
+<h4>来源</h4>
+<ul class="src"><li>Lampa，1924 <a href="https://doi.org/10.1007/BF01328021">Z. Physik 27, 138</a></li><li>Terrell，1959 <a href="https://doi.org/10.1103/PhysRev.116.1041">Phys. Rev. 116, 1041</a></li><li>Penrose，1959 <a href="https://doi.org/10.1017/S0305004100033776">Proc. Camb. Phil. Soc. 55, 137</a></li><li>Hornof 等，2025，维也纳的实验 <a href="https://doi.org/10.1038/s42005-025-02003-6">Commun. Phys. 8, 161</a> <a href="https://arxiv.org/abs/2409.04296">arXiv</a> <a href="https://www.tuwien.at/en/all-news/news/spezielle-relativitaetstheorie-sichtbar-gemacht">学校新闻稿</a></li></ul>
+<p><a href="#q2">回到第 2 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 3 题　车里的挂件和气球</summary>
+<div id="c3" class="body">
+<p>车里每样东西都多受一份往后的力。把它和重力 <i>g</i> 合起来，就是车里新的「下」。车的加速度记作 <i>a</i>。</p><div class="eq"><div>tan θ = <span class="fr"><span><i>a</i></span><span><i>g</i></span></span></div></div><p>θ 是新的「下」和竖直方向的夹角。</p><p>挂件的绳子沿着新的「下」，往后歪 θ。空气的浮力逆着新的「下」，气球的绳子就往前歪 θ。角度完全一样，和气球多大、多轻都没关系，只要它比空气轻。</p><table><tr><th>车的加速度</th><th>两根绳子各歪</th></tr><tr><td>1 m/s²</td><td>5.8°</td></tr><tr><td>3 m/s²</td><td>17.0°</td></tr><tr><td>5 m/s²</td><td>27.0°</td></tr></table><p>普通家用车起步大约是 3 m/s²。刚起步时空气会晃几下，所以题目说「等稳定后」。</p>
+<h4>来源</h4>
+<ul class="src"><li>「一生最快乐的念头」，转引自 Weinstein <a href="https://arxiv.org/abs/1208.5137">arXiv:1208.5137</a></li><li>爱因斯坦，1907，讲加速和引力的综述 <a href="https://archive.org/details/jahrbuch-der-radioaktivitat-und-elektronik-4.1907">原刊扫描</a></li><li>标准重力加速度 <a href="https://physics.nist.gov/cgi-bin/cuu/Value?gn">NIST</a></li></ul>
+<p><a href="#q3">回到第 3 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 4 题　很长的棍子</summary>
+<div id="c4" class="body">
+<p>先看题目里的数。4.8 万公里长，一秒一圈，末端走的是一个大圆。</p><div class="eq"><div>2π × 48000 公里 ≈ 每秒 30.2 万公里</div></div><p>光速是每秒 29.98 万公里，差不多正好。</p><p>再看棍子什么时候断。越靠近转轴，外面要拽的棍子越多，拉得越紧。转轴那里最紧。</p><div class="eq"><div>转轴处的拉力（每单位截面） = ½ ρ <i>v</i>²</div><div>末端最快速度² = <span class="fr"><span>2σ</span><span>ρ</span></span></div></div><p>σ 是材料的强度，ρ 是密度，<i>v</i> 是末端速度。式子里没有长度，也没有粗细。</p><table><tr><th>材料</th><th>末端最快</th></tr><tr><td>碳纤维丝 T700S（4900 MPa，1.80 g/cm³）</td><td class="nw">2333 m/s</td></tr><tr><td>同款碳纤维加树脂做成的棍子</td><td class="nw">约 1.9 km/s</td></tr><tr><td>高强度钢（约 2068 MPa，8.0 g/cm³）</td><td class="nw">719 m/s</td></tr><tr><td>普通结构钢（取 400 MPa）</td><td class="nw">319 m/s</td></tr></table><p>光速是 2333 m/s 的约 12.8 万倍。</p><p>末端到每秒 2.3 公里时，这根棍子转一圈要一天半左右。</p>
+<h4>来源</h4>
+<ul class="src"><li>碳纤维的强度和密度 <a href="https://www.toraycma.com/wp-content/uploads/T700S-Data-Sheet.pdf">东丽 T700S 数据表</a></li><li>高强度钢 <a href="https://en.wikipedia.org/wiki/Maraging_steel">维基百科，马氏时效钢</a></li><li>普通结构钢 <a href="https://metinvestholding.com/en/products/steel-grades/s235jr">Metinvest S235JR</a></li></ul>
+<p><a href="#q4">回到第 4 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 5 题　看到的太阳和拉着你的太阳</summary>
+<div id="c5" class="body">
+<p>地球横着跑，阳光看着就往前斜了一个小角。</p><div class="eq"><div>偏的角度 ≈ <span class="fr"><span>地球的速度</span><span>光速</span></span></div><div>= <span class="fr"><span>29.78 公里/秒</span><span>299792 公里/秒</span></span></div><div>≈ 9.93 × 10<sup>−5</sup> 弧度 ≈ <b>20.5 角秒</b></div></div><p>太阳看上去宽 1919 角秒，20.5 角秒约是它的 1.07%。</p><p>阳光在路上走 499 秒，也就是 8.32 分钟。</p><p>引力这边可以反过来想。要是引力也偏 20 角秒，地球每转一圈都会被往前推一点，大约 1600 年轨道就会明显变大。太阳系已经稳稳转了几十亿年。</p><p>太阳自己也会晃一点点。8 分多钟里它只挪约 6 公里，看上去是 0.009 角秒，可以不管。</p>
+<h4>来源</h4>
+<ul class="src"><li>Bradley，光行差 <a href="https://doi.org/10.1098/rstl.1727.0064">Phil. Trans. 35, 637</a></li><li>Carlip，2000，引力为什么指向现在的位置 <a href="https://doi.org/10.1016/S0375-9601(00)00101-8">Phys. Lett. A 267, 81</a> <a href="https://arxiv.org/abs/gr-qc/9909087">arXiv</a></li><li>2017 年中子星相撞 <a href="https://doi.org/10.3847/2041-8213/aa920c">ApJL 848, L13</a> <a href="https://doi.org/10.1103/PhysRevLett.119.161101">PRL 119, 161101</a></li><li>地球和太阳的数据 <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html">NASA 地球</a> <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html">NASA 太阳</a> <a href="https://syrte.obspm.fr/IAU_resolutions/Sumredef_au.html">日地距离</a></li></ul>
+<p><a href="#q5">回到第 5 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 6 题　空间站和同步卫星</summary>
+<div id="c6" class="body">
+<p>把高度和速度两份影响加起来，和海平面上的钟比。</p><div class="eq"><div>快慢的比例 = 高度那份 − <span class="fr"><span><i>v</i>²</span><span>2<i>c</i>²</span></span></div></div><table><tr><th></th><th>高度那份</th><th>速度那份</th><th>合起来每天</th></tr><tr><td>空间站</td><td>+0.43</td><td>−3.27</td><td>慢 24.6 微秒</td></tr><tr><td>同步卫星</td><td>+5.92</td><td>−0.53</td><td>快 46.6 微秒</td></tr><tr><td>导航卫星</td><td>+5.30</td><td>−0.83</td><td>快 38.6 微秒</td></tr></table><p><small>中间两列的单位是 10<sup>−10</sup>。</small></p><p>把 38.6 微秒乘上光速，是 11.6 公里。常见的说法是每天 38 微秒，差别只在取整。</p><p>两份正好打平的高度：</p><div class="eq"><div>轨道半径 ≈ <span class="fr"><span>3<i>GM</i></span><span>2<i>W</i></span></span> ≈ 9546 公里</div></div><p><i>W</i> 是海平面上的重力位，62636856 m²/s²。减掉地球半径，离地约 3170 公里。</p>
+<h4>来源</h4>
+<ul class="src"><li>导航卫星的钟，Ashby <a href="https://www.aapt.org/doorway/tgru/articles/ashbyarticle.pdf">AAPT 文章</a> <a href="https://doi.org/10.12942/lrr-2003-1">Living Rev. Relativ. 6, 1</a></li><li>卫星钟出厂时调慢多少 <a href="https://www.gps.gov/sites/default/files/2026-05/PCN_IS-200N-RFC544_20260507.pdf">GPS 官方文件</a></li><li>空间站的高度和速度 <a href="https://science.nasa.gov/missions/landsat/flying-high-landsat-8-sees-the-international-space-station/">NASA 1</a> <a href="https://www.nasa.gov/reference/international-space-station/">NASA 2</a></li><li>同步轨道半径 <a href="https://en.wikipedia.org/wiki/Geostationary_orbit">维基百科</a></li><li>海平面上的重力位 <a href="https://arxiv.org/abs/astro-ph/0303376">IAU 2000 决议</a></li></ul>
+<p><a href="#q6">回到第 6 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 7 题　赤道和北极</summary>
+<div id="c7" class="body">
+<p>只算速度，就是爱因斯坦 1905 年那一步：</p><div class="eq"><div><span class="fr"><span><i>v</i>²</span><span>2<i>c</i>²</span></span> = <span class="fr"><span>465.1²</span><span>2<i>c</i>²</span></span> ≈ 1.20 × 10<sup>−12</sup></div><div>每天慢约 <b>104 纳秒</b></div></div><p>再把引力放进来。引力和自转两份合在一起，叫重力位，记作 <i>W</i>。</p><div class="eq"><div>钟变慢的比例 = <span class="fr"><span><i>W</i></span><span><i>c</i>²</span></span></div></div><p>水会流。平静的海面会自己流成 <i>W</i> 处处相等的形状。<i>W</i> 一样，钟就一样快。赤道慢掉的 104 纳秒，正好被补回来。</p><p>这里有个坑。赤道比两极离地心远 21.4 公里。要是把地球当成一个点，只按这 21.4 公里算，每天会快 202 纳秒，补过头了。赤道鼓出来的那一圈也有质量，也在拉赤道的钟，要一起算。</p><p>把地球的扁也算进去，赤道和北极只差约 1 × 10<sup>−15</sup>，是速度那份的千分之一。剩下这点来自更细的形状，没再往下算。</p>
+<h4>来源</h4>
+<ul class="src"><li>爱因斯坦，1905，《论动体的电动力学》第 4 节末句 <a href="https://doi.org/10.1002/andp.19053221004">原刊</a> <a href="https://de.wikisource.org/wiki/Zur_Elektrodynamik_bewegter_K%C3%B6rper">德文全文</a> <a href="https://www.fourmilab.ch/etexts/einstein/specrel/www/">英译</a></li><li>爱因斯坦，1907，第 19 节讲引力对钟的影响 <a href="https://archive.org/details/jahrbuch-der-radioaktivitat-und-elektronik-4.1907">原刊扫描</a></li><li>海平面上的钟走得一样快 <a href="https://www.aapt.org/doorway/tgru/articles/ashbyarticle.pdf">Ashby</a> <a href="https://larochelle.obspm.fr/content/chapter10/tn36_c10.pdf">IERS 2010 第 10 章</a></li><li>地球自转速度和半径 <a href="https://iers-conventions.obspm.fr/archive/2003/chapter1/tn32_c1.pdf">IERS 2003 表 1.1</a> <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html">NASA 地球数据表</a></li></ul>
+<p><a href="#q7">回到第 7 题</a></p>
+</div>
+</details>
+
+<details class="card calc"><summary>第 8 题　回头看地球</summary>
+<div id="c8" class="body">
+<p>船上的钟走了 τ，这时看到的地球是出发后 <i>t</i> 的样子：</p><div class="eq"><div><i>t</i> = <span class="fr"><span><i>c</i></span><span><i>g</i></span></span> × ( 1 − <i>e</i><sup>−<i>g</i>τ/<i>c</i></sup> )</div></div><p>τ 再大，括号里也到不了 1。所以看到的时间有个上限：</p><div class="eq"><div><span class="fr"><span><i>c</i></span><span><i>g</i></span></span> = <span class="fr"><span>299792458</span><span>9.80665</span></span> 秒 ≈ <b>353.8 天</b></div></div><table><tr><th>船上过了</th><th>看到地球的第几天</th></tr><tr><td>1 年</td><td>227.8</td></tr><tr><td>2 年</td><td>308.9</td></tr><tr><td>5 年</td><td>351.8</td></tr><tr><td>30 年</td><td>353.8，离上限只差约 1 微秒</td></tr></table><p>30 年时，画面放慢到 3.6 × 10<sup>−14</sup> 倍，光的波长也按同样的倍数拉长。500 纳米的绿光会变成约 1.4 万公里长的波。所以题目写了「什么波段都看得见」。</p>
+<h4>来源</h4>
+<ul class="src"><li>一直加速的飞船，身后有一道光追不过来的线 <a href="https://math.ucr.edu/home/baez/physics/Relativity/SR/Rocket/rocket.html">The Relativistic Rocket</a></li><li>光速和标准重力加速度 <a href="https://physics.nist.gov/cgi-bin/cuu/Value?c">NIST 光速</a> <a href="https://physics.nist.gov/cgi-bin/cuu/Value?gn">NIST 重力加速度</a></li></ul>
+<p><a href="#q8">回到第 8 题</a></p>
+</div>
+</details>
+
+</section>
+
+<section id="outline">
+<h2>三、视频大纲</h2>
+<p>这套题会做成一条视频。这里只说讲什么，不写答案。</p>
+<h3>怎么走</h3>
+<ol class="list">
+<li><b>开场</b><br>你来参加一场考试，考场从珠峰顶排到深空。其中有一道，爱因斯坦当年也整错了。先说一声，题目都简化过，算法和来源放在简介里。</li>
+<li><b>一题一题做</b><br>每题先看图、念题，再给几秒倒数。时间到了公布答案，讲为什么。</li>
+<li><b>做完 4 题看一眼分数</b><br>这时满分 12。拿到 9 分以上，就在钻石线上。</li>
+<li><b>第 7 题讲得最久</b><br>第 1、3、6 题学到的东西，在这里合起来用。</li>
+<li><b>第 8 题收尾</b><br>坐飞船离开地球，回头看。</li>
+<li><b>算分</b><br>对一下段位，把段位卡截图发到评论区。</li>
+</ol>
+<h3>计分和段位</h3>
+<p>每题 3、2、1、0 分，8 题满分 24。14 分铂金，18 分钻石，21 分星辰，满分王者。完整的表在<a href="#rank">题目最后</a>。</p>
+<h3>每题讲什么</h3>
+<ol class="list"><li><b>珠峰和海边</b><br>两台一样的钟，一台在最高的山顶，一台在海边。比快慢，也比差多少。</li><li><b>飞过的骰子</b><br>给一个接近光速的骰子拍张照，猜照片里是什么样。</li><li><b>车里的挂件和气球</b><br>车一直加速，挂件和氦气球的绳子各往哪边歪。</li><li><b>很长的棍子</b><br>抡起一根 4.8 万公里长的碳纤维棍子，末端最快能多快。</li><li><b>看到的太阳和拉着你的太阳</b><br>你看到的太阳，和用引力拉着你的太阳，在不在同一个方向。</li><li><b>空间站和同步卫星</b><br>把两台钟送上天，一台低一台高，和地面的钟比快慢。</li><li><b>赤道和北极</b><br>赤道一台钟，北极一台钟，都在海平面上。前面几题用过的东西，这里一起用。</li><li><b>回头看地球</b><br>坐上一直加速的飞船，30 年后回头，看到的是哪一天的地球。</li></ol>
+</section>
+<footer>羊驼爸比。哪里算错了，欢迎指出来。</footer>
+</main>
+</body>
+</html>
